@@ -1,0 +1,12 @@
+{
+  "name": "nikolaybutnik.me",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"cd frontend && pnpm dev\" \"cd backend && pnpm dev\""
+  },
+  "author": "Nikolay Butnik",
+  "description": "The online portfolio of Nikolay Butnik, featuring an intelligent chatbot.",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
